@@ -1,16 +1,33 @@
-## Hi there 👋
+# 박소현 | 웹 개발
 
-<!--
-**sohyun222222/sohyun222222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java와 Spring Boot로 API를 만들고, React 화면과 연결하는 웹 개발을 하고 있습니다. 팀 프로젝트에서 상품 수정 충돌과 후기 등록 오류를 다루며, 화면에 보이는 결과와 서버에 저장된 상태를 함께 확인하는 방법을 배웠습니다.
 
-Here are some ideas to get you started:
+## 팀 프로젝트
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 랜서픽 LancerPick
+
+프리랜서 서비스를 검색하고 주문할 수 있는 거래 플랫폼입니다. 판매자 프로필, 상품 관리와 검색, 관심 상품, 구매 후기의 화면과 API를 담당했습니다.
+
+- **상품 수정 충돌** — 서버에서 상품 버전을 비교해 오래된 수정 요청에 HTTP 409를 반환했습니다. 화면에는 작성 중인 내용과 최신 상품 정보를 함께 표시해 사용자가 변경 내용을 확인하고 다시 수정할 수 있도록 했습니다.
+- **후기 등록 응답 오류** — 서버에 후기가 저장됐는데 화면에는 오류가 표시되는 상황을 재현했습니다. 오류가 나면 주문 상세를 다시 조회해 저장된 후기를 표시하도록 수정했고, 요청 기록과 DB에서 등록 요청 1회와 저장된 후기 1건을 확인했습니다.
+
+[랜서픽 저장소](https://github.com/sohyun222222/lancerpick)
+
+### 축제모아 FestivalMoa
+
+지역 축제를 검색하고 사진 후기를 공유하는 웹 서비스입니다. React 공통 화면과 라우팅, 축제 목록과 상세, 카카오맵, 관리자 축제 화면, 마이페이지를 담당했습니다.
+
+- **축제 탐색과 관심 저장** — 검색과 지역 필터를 구현하고, 축제 상세에서 위치와 후기를 확인할 수 있도록 연결했습니다. 로그인 상태에 따라 관심 저장과 카카오 로그인 화면으로 이어지도록 구성했습니다.
+- **카카오맵 연동** — 축제 상세 지도와 관리자 주소 검색을 연결했습니다. 팀 앱의 카카오맵 설정으로 발생한 HTTP 403 오류를 확인하고, 재현 조건을 팀 문서에 남겼습니다.
+
+[축제모아 저장소](https://github.com/sohyun222222/festival-moa)
+
+## 사용 기술
+
+| 분야 | 기술 |
+| --- | --- |
+| 프런트엔드 | React, JavaScript, TypeScript, React Router, Vite, Kakao Maps JavaScript SDK |
+| 백엔드 | Java, Spring Boot, REST API |
+| 데이터베이스 | MySQL, Spring Data JPA, QueryDSL |
+| 협업과 검증 | Git, GitHub Pull Request, 브라우저 테스트 |
+| 수업 실습 | MyBatis |
